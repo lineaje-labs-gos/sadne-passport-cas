@@ -1,20 +1,26 @@
 {
   "name": "passport-cas",
-  "version": "0.1.0",
+  "version": "0.1.1-lineaje-01",
   "description": "Cas authentication strategies for Passport.",
   "main": "index.js",
   "scripts": {},
   "repository": {
     "type": "git",
-    "url": "git@github.com:sadne/passport-cas.git"
+    "url": "https://github.com/lineaje-labs-gos/sadne-passport-cas"
   },
   "keywords": [
     "passport",
     "auth",
     "cas"
   ],
-  "author": "不会飞的羊",
+  "author": "\u4e0d\u4f1a\u98de\u7684\u7f8a",
   "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
   "bugs": {
     "url": "https://github.com/sadne/passport-cas/issues"
   },
@@ -22,7 +28,6 @@
   "dependencies": {
     "node-uuid": "1.4.1",
     "underscore": "1.6.0",
-    "xml2js" : "0.4.4"
-
+    "xml2js": "0.4.4"
   }
 }
