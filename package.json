@@ -26,8 +26,16 @@
   },
   "homepage": "https://github.com/sadne/passport-cas",
   "dependencies": {
-    "node-uuid": "1.4.1",
-    "underscore": "1.6.0",
+    "node-uuid": ">=1.4.8",
+    "underscore": ">=1.13.8",
     "xml2js": "0.4.4"
+  },
+  "overrides": {
+    "node-uuid": ">=1.4.8",
+    "underscore": ">=1.13.8"
+  },
+  "resolutions": {
+    "node-uuid": ">=1.4.8",
+    "underscore": ">=1.13.8"
   }
 }
